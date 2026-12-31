@@ -10,11 +10,11 @@
 
 ### 1. Data Analyst Portfolio
 
-[![Data Analyst Portfolio](Screenshots/00_Portfolio_Contact_Sheet.png)](videos/Data_Analyst_Portfolio_Promo_16x9_1080p.mp4)
+[![Data Analyst Portfolio](Screenshots/00_Portfolio_Contact_Sheet.png)](https://lnkd.in/p/g7ece_Ub)
 
 ### 2. Small Business BI Showcase
 
-[![Small Business BI Showcase](Screenshots/Thumb2.png)](videos/Small_Business_BI_Showcase_91s_1080p.mp4)
+[![Small Business BI Showcase](Screenshots/Thumb2.png)](https://lnkd.in/p/g7ece_Ub)
 
 ---
 
