@@ -6,10 +6,15 @@
 
 **[Explore the Interactive Dashboard Showcase](https://spore-heat-78185415.figma.site/)**
 
-### Portfolio Videos
+## Portfolio Video Showcase
 
-- [Data Analyst Portfolio — Promo Video](videos/Data_Analyst_Portfolio_Promo_16x9_1080p.mp4)
-- [Small Business BI Showcase — 91 Seconds](videos/Small_Business_BI_Showcase_91s_1080p.mp4)
+### 1. Data Analyst Portfolio
+
+[![Data Analyst Portfolio](Screenshots/00_Portfolio_Contact_Sheet.png)](videos/Data_Analyst_Portfolio_Promo_16x9_1080p.mp4)
+
+### 2. Small Business BI Showcase
+
+[![Small Business BI Showcase](Screenshots/Thumb2.png)](videos/Small_Business_BI_Showcase_91s_1080p.mp4)
 
 ---
 
