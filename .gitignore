@@ -1,0 +1,24 @@
+# Dependencies & build caches
+**/node_modules/
+**/build/
+**/.tmp/
+**/.hyperframes/
+**/renders/
+
+# Unused legacy / large raw media (final MP4s hosted via GitHub Releases v1.0.0)
+Video/
+Assets/bgm_portfolio_ambient.wav
+Assets/3d_earth_globe_accent.png
+Assets/3d_logistics_crate_accent.png
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.env
+.env*
+*.twbr
+~*
+webpack.statistics*.html
+Assets/pbiviz-3d-globe/package-lock.json

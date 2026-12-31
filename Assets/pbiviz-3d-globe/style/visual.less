@@ -1,0 +1,65 @@
+.globe-root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  user-select: none;
+  font-family: "Segoe UI", -apple-system, sans-serif;
+}
+
+.globe-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: grab;
+}
+
+.globe-canvas:active {
+  cursor: grabbing;
+}
+
+.globe-hud {
+  position: absolute;
+  left: 12px;
+  bottom: 10px;
+  font-size: 11px;
+  letter-spacing: 0.01em;
+  pointer-events: none;
+  opacity: 0.78;
+}
+
+.globe-legend {
+  position: absolute;
+  right: 12px;
+  top: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 11px;
+  pointer-events: none;
+}
+
+.globe-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.globe-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.globe-hover-tag {
+  position: absolute;
+  left: 12px;
+  top: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 8px;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+}

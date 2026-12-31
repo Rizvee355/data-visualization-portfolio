@@ -1,0 +1,17 @@
+{
+		"version": "1.0.0.0",
+		"author": {"name":"Data Visualization Portfolio","email":"portfolio@local.dev"},
+		"resources": [
+			{
+				"resourceId": "rId0",
+				"sourceType": 5,
+				"file": "resources/portfolio3DGlobeB84F2A19E7C3.pbiviz.json"
+			}
+		],
+		"visual": {"name":"portfolio3DGlobe","displayName":"Interactive 3D Globe","guid":"portfolio3DGlobeB84F2A19E7C3","visualClassName":"Visual","version":"1.0.0.0","description":"Interactive Three.js WebGL 3D Globe with clickable cross-filtering and tooltips for Power BI","supportUrl":"https://github.com","gitHubUrl":"https://github.com"},
+		"metadata": {
+			"pbivizjson": {
+				"resourceId": "rId0"
+			}
+		}
+	}

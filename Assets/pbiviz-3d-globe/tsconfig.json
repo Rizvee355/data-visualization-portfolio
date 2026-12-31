@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "allowJs": false,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "target": "es2020",
+    "sourceMap": false,
+    "outDir": "./.tmp/build/",
+    "moduleResolution": "node",
+    "declaration": false,
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "esModuleInterop": true
+  },
+  "files": [
+    "./src/visual.ts"
+  ]
+}

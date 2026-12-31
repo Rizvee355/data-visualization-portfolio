@@ -1,0 +1,59 @@
+{
+  "dataRoles": [
+    {
+      "displayName": "Location",
+      "name": "location",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Value",
+      "name": "measure",
+      "kind": "Measure"
+    },
+    {
+      "displayName": "Category",
+      "name": "category",
+      "kind": "Grouping"
+    }
+  ],
+  "dataViewMappings": [
+    {
+      "categorical": {
+        "categories": {
+          "select": [
+            { "for": { "in": "location" } },
+            { "for": { "in": "category" } }
+          ]
+        },
+        "values": {
+          "select": [
+            { "bind": { "to": "measure" } }
+          ]
+        }
+      }
+    }
+  ],
+  "objects": {
+    "globeSettings": {
+      "displayName": "Globe Style",
+      "properties": {
+        "themeMode": {
+          "displayName": "Theme",
+          "type": {
+            "enumeration": [
+              { "displayName": "Auto", "value": "auto" },
+              { "displayName": "Dark Executive", "value": "dark" },
+              { "displayName": "Warm Clay", "value": "warm" }
+            ]
+          }
+        },
+        "autoRotate": {
+          "displayName": "Subtle Auto-Rotate",
+          "type": { "bool": true }
+        }
+      }
+    }
+  },
+  "supportsHighlight": true,
+  "privileges": []
+}
