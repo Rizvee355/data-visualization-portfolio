@@ -2,9 +2,14 @@
 
 **By Rizvee** · 7 End-to-End Interactive Dashboards · Custom Three.js WebGL 3D Globe Visual (`.pbiviz`) · 100% QA-Reconciled Data
 
-![Portfolio Contact Sheet](Screenshots/00_Portfolio_Contact_Sheet.png)
+## Live Portfolio & Video Showcase
 
-> **Portfolio Showcase & Promo Videos:** Download or stream the full **105-second portfolio walkthrough** and the **41-second 16:9 & 9:16 promo reels** from [GitHub Releases (`v1.0.0`)](https://github.com/Rizvee355/data-visualization-portfolio/releases/tag/v1.0.0).
+**[Explore the Interactive Dashboard Showcase](https://spore-heat-78185415.figma.site/)**
+
+### Portfolio Videos
+
+- [Data Analyst Portfolio — Promo Video](videos/Data_Analyst_Portfolio_Promo_16x9_1080p.mp4)
+- [Small Business BI Showcase — 91 Seconds](videos/Small_Business_BI_Showcase_91s_1080p.mp4)
 
 ---
 
