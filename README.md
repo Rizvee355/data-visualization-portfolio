@@ -14,7 +14,7 @@
 
 ### 2. Small Business BI Showcase
 
-[![Small Business BI Showcase](Screenshots/Thumb2.png)](https://lnkd.in/p/g7ece_Ub)
+[![Small Business BI Showcase](Screenshots/Thumb2.png)](https://lnkd.in/p/gV47_AyV)
 
 ---
 
